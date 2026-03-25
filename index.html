@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Agency</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0f1a;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* NAV */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 50px;
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.85);
+    z-index: 10;
+}
+
+.logo { 
+    font-weight: bold; 
+    font-size: 28px;
+}
+
+.nav .btn-contact {
+    background: linear-gradient(90deg,#22c55e,#4ade80);
+    color: black;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav .btn-contact:hover { transform: scale(1.05); }
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    animation: fade 1s ease-in;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #9ca3af;
+    max-width: 600px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.hero a.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 16px 40px;
+    background: linear-gradient(90deg,#22c55e,#4ade80);
+    color: black;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.hero a.btn:hover {
+    transform: scale(1.05);
+}
+
+/* SECTION */
+.section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #111827;
+    padding: 30px;
+    width: 280px;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+/* PRICING */
+.price {
+    background: #020617;
+    padding: 80px 20px;
+}
+
+.price-card {
+    background: #111827;
+    margin: 20px;
+    padding: 30px;
+    width: 280px;
+    border-radius: 18px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.price-card h3 {
+    color: #22c55e;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* FORM */
+form {
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+button {
+    padding: 14px;
+    width: 100%;
+    background: #22c55e;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+/* ANIMATION */
+@keyframes fade {
+    from {opacity:0; transform: translateY(20px);}
+    to {opacity:1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="nav">
+    <div class="logo">AI Agency</div>
+    <a class="btn-contact" href="https://t.me/Testdigitalagency2bot" target="_blank">Зв’язатися</a>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Автоматизація бізнесу через ІІ</h1>
+    <p>Ми збільшуємо прибуток і зменшуємо витрати за допомогою сучасних технологій штучного інтелекту. Створюємо чат-ботів, автоматизуємо процеси та робимо продаючі сайти під ключ.</p>
+    <a class="btn" href="#form-section">Залишити заявку</a>
+</div>
+
+<!-- Услуги -->
+<div class="section">
+    <h2>Наші послуги</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Чат-боти</h3>
+            <p>Telegram-боти під ключ, інтеграція з CRM, автоматизація підтримки клієнтів.</p>
+        </div>
+        <div class="card">
+            <h3>AI автоматизація</h3>
+            <p>Автоматизація рутинних процесів, аналітика даних, підвищення ефективності команди.</p>
+        </div>
+        <div class="card">
+            <h3>Сайти</h3>
+            <p>Продаючі лендинги та корпоративні сайти з сучасним дизайном і адаптивністю.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Цены -->
+<div class="price">
+    <h2>Ціни</h2>
+    <div class="price-card">
+        <h3>Старт</h3>
+        <p>$50</p>
+        <p>Простий бот або сайт для тестування ідеї.</p>
+    </div>
+    <div class="price-card">
+        <h3>Бізнес</h3>
+        <p>$150</p>
+        <p>Автоматизація + сайт під ключ для розвитку компанії.</p>
+    </div>
+    <div class="price-card">
+        <h3>PRO</h3>
+        <p>$300+</p>
+        <p>Повний комплекс послуг: боти, автоматизація та сайт з інтеграціями.</p>
+    </div>
+</div>
+
+<!-- Форма -->
+<div class="section" id="form-section">
+    <h2>Залишити заявку</h2>
+
+    <form onsubmit="sendToTelegram(event)">
+        <input type="text" id="name" placeholder="Ім'я" required>
+        <input type="text" id="contact" placeholder="Telegram або телефон" required>
+        <textarea id="message" placeholder="Що потрібно?" required></textarea>
+        <button type="submit">Відправити</button>
+    </form>
+</div>
+
+<script>
+function sendToTelegram(e) {
+    e.preventDefault();
+
+    const token = "ВАШ_ТОКЕН_БОТА"; // 8603654173:AAG-rrl-POazfn2kLxu9KDoSqYkS0U5E4yI
+    const chat_id = "ВАШ_CHAT_ID";   //-5111053966
+
+    let name = document.getElementById("name").value;
+    let contact = document.getElementById("contact").value;
+    let message = document.getElementById("message").value;
+
+    let text = `Заявка:\nІм'я: ${name}\nКонтакт: ${contact}\nЗадача: ${message}`;
+
+    fetch(`https://api.telegram.org/bot${token}/sendMessage?chat_id=${chat_id}&text=${encodeURIComponent(text)}`)
+    .then(res => {
+        if(res.ok){
+            alert("Заявка відправлена!");
+            document.querySelector("form").reset();
+        } else {
+            alert("Помилка при відправці заявки.");
+        }
+    })
+    .catch(err => alert("Помилка при відправці заявки."));
+}
+</script>
+
+</body>
+</html> 
